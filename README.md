@@ -246,4 +246,4 @@ Last run on 26 December 2026, Python 3.12:
 
 ## License
 
-Intended for release under the MIT License. A `LICENSE` file has not been added yet.
+The code is under the [MIT License](LICENSE). The PlantVillage and PlantDoc photos have their own terms.
